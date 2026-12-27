@@ -57,9 +57,9 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
   --bg:#080808;--bg2:#0A0A0A;--bg3:#0E0E0E;--bg4:#141414;
-  --purple:#8B5CF6;--purple-dim:#6D45D0;--purple-light:#A78BFA;
+  --purple:#8B5CF6;--purple-btn:#7C4DED;--purple-dim:#6D45D0;--purple-light:#A78BFA;
   --cyan:#06B6D4;--green:#22C55E;--amber:#F59E0B;--red:#EF4444;
-  --text:#E8E8E8;--text2:#AAAAAA;--text3:#777777;
+  --text:#E8E8E8;--text2:#AAAAAA;--text3:#8A8A8A;
   --border:#1E1E1E;
 }
 html{scroll-behavior:smooth}
@@ -70,7 +70,7 @@ a:hover{color:var(--purple)}
 /* LANG TOGGLE */
 .lang-toggle{display:flex;gap:2px;background:var(--bg3);border-radius:8px;padding:2px;margin-left:1rem}
 .lang-btn{padding:.35rem .65rem;border-radius:6px;font-size:.75rem;font-weight:600;cursor:pointer;border:none;background:transparent;color:var(--text3);transition:all .2s}
-.lang-btn.active{background:var(--purple);color:#fff}
+.lang-btn.active{background:var(--purple-btn);color:#fff}
 [data-lang="en"]{display:none !important}
 body.en [data-lang="en"]{display:revert !important}
 body.en [data-lang="es"]{display:none !important}
@@ -84,8 +84,8 @@ nav{position:fixed;top:0;width:100%;background:rgba(8,8,8,.85);backdrop-filter:b
 .nav-links{display:flex;gap:2rem;list-style:none}
 .nav-links a{color:var(--text2);font-size:.875rem;font-weight:500;transition:color .2s}
 .nav-links a:hover{color:var(--text)}
-.nav-cta{background:var(--purple);color:#fff;padding:.5rem 1.25rem;border-radius:8px;font-size:.875rem;font-weight:600;transition:all .2s}
-.nav-cta:hover{background:var(--purple-light);color:#fff;transform:translateY(-1px)}
+.nav-cta{background:var(--purple-btn);color:#fff;padding:.5rem 1.25rem;border-radius:8px;font-size:.875rem;font-weight:600;transition:all .2s}
+.nav-cta:hover{background:var(--purple-dim);color:#fff;transform:translateY(-1px)}
 
 /* HERO */
 .hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:8rem 2rem 4rem;position:relative;overflow:hidden}
@@ -98,7 +98,7 @@ nav{position:fixed;top:0;width:100%;background:rgba(8,8,8,.85);backdrop-filter:b
 .hero p{font-size:1.2rem;color:var(--text2);max-width:600px;margin:0 auto 2.5rem}
 .hero-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
 .btn{padding:.85rem 2rem;border-radius:12px;font-size:1rem;font-weight:600;border:none;cursor:pointer;transition:all .25s;display:inline-flex;align-items:center;gap:.5rem}
-.btn-primary{background:linear-gradient(135deg,var(--purple),var(--purple-dim));color:#fff;box-shadow:0 4px 24px rgba(139,92,246,.3)}
+.btn-primary{background:linear-gradient(135deg,var(--purple-btn),var(--purple-dim));color:#fff;box-shadow:0 4px 24px rgba(139,92,246,.3)}
 .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(139,92,246,.4);color:#fff}
 .btn-secondary{background:var(--bg3);color:var(--text);border:1px solid var(--border)}
 .btn-secondary:hover{border-color:var(--purple);background:var(--bg4);color:#fff;transform:translateY(-2px)}
@@ -223,14 +223,16 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem;text-align:center}
         <li><a href="manual.html">Manual</a></li>
       </ul>
       <div class="lang-toggle" role="group" aria-label="Idioma / Language">
-        <button class="lang-btn active" onclick="setLang('es')" aria-label="Español" lang="es">ES</button>
-        <button class="lang-btn" onclick="setLang('en')" aria-label="English" lang="en">EN</button>
+        <button class="lang-btn active" onclick="setLang('es')" title="Español" lang="es">ES</button>
+        <button class="lang-btn" onclick="setLang('en')" title="English" lang="en">EN</button>
       </div>
       <a href="#download" class="nav-cta" data-lang="es">Descargar Gratis</a>
       <a href="#download" class="nav-cta" data-lang="en">Download Free</a>
     </div>
   </div>
 </nav>
+
+<main>
 
 <!-- HERO -->
 <section class="hero" id="home">
@@ -347,8 +349,8 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem;text-align:center}
   <div class="container">
     <div class="section-label" data-lang="es">Solo aquí</div>
     <div class="section-label" data-lang="en">Only here</div>
-    <div class="section-title" data-lang="es">Lo que no hace ninguna otra app</div>
-    <div class="section-title" data-lang="en">What no other app does</div>
+    <h2 class="section-title" data-lang="es">Lo que no hace ninguna otra app</h2>
+    <h2 class="section-title" data-lang="en">What no other app does</h2>
     <div class="features-grid" data-lang="es">
       <div class="feature-card">
         <div class="feature-icon fi-purple">&#129504;</div>
@@ -421,8 +423,8 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem;text-align:center}
   <div class="container">
     <div class="section-label">Features</div>
 
-    <div class="section-title" data-lang="es">Todo lo que necesitas para tu sesión perfecta</div>
-    <div class="section-title" data-lang="en">Everything you need for the perfect session</div>
+    <h2 class="section-title" data-lang="es">Todo lo que necesitas para tu sesión perfecta</h2>
+    <h2 class="section-title" data-lang="en">Everything you need for the perfect session</h2>
 
     <p class="section-desc" data-lang="es">Análisis profesional de audio con tecnología de última generación.</p>
     <p class="section-desc" data-lang="en">Professional audio analysis with cutting-edge technology.</p>
@@ -503,8 +505,8 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem;text-align:center}
     <div style="text-align:center">
       <div class="section-label" data-lang="es">Capturas</div>
       <div class="section-label" data-lang="en">Screenshots</div>
-      <div class="section-title" data-lang="es">Interfaz profesional, sin compromiso</div>
-      <div class="section-title" data-lang="en">Professional interface, no compromise</div>
+      <h2 class="section-title" data-lang="es">Interfaz profesional, sin compromiso</h2>
+      <h2 class="section-title" data-lang="en">Professional interface, no compromise</h2>
       <p class="section-desc" style="margin:0 auto" data-lang="es">Workspace multi-panel, waveform espectral, flow designer y más.</p>
       <p class="section-desc" style="margin:0 auto" data-lang="en">Multi-panel workspace, spectral waveform, flow designer and more.</p>
     </div>
@@ -533,8 +535,8 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem;text-align:center}
 <section id="mobile">
   <div class="container" style="text-align:center">
     <div class="section-label">Mobile App</div>
-    <div class="section-title" data-lang="es">Tu biblioteca en el bolsillo</div>
-    <div class="section-title" data-lang="en">Your library in your pocket</div>
+    <h2 class="section-title" data-lang="es">Tu biblioteca en el bolsillo</h2>
+    <h2 class="section-title" data-lang="en">Your library in your pocket</h2>
     <!-- iOS lleva publicado desde hace meses (App Store id 6763842357). Esta
          linea decia «proximamente» y estaba echando para atras a la mitad del
          parque movil sin que nadie lo viera: el usuario de iPhone leia que su
@@ -563,15 +565,15 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem;text-align:center}
   <div class="container" style="text-align:center">
     <div class="section-label" data-lang="es">Cómo funciona</div>
     <div class="section-label" data-lang="en">How It Works</div>
-    <div class="section-title" data-lang="es">De tu carpeta a tu sesión en 3 pasos</div>
-    <div class="section-title" data-lang="en">From your folder to your session in 3 steps</div>
+    <h2 class="section-title" data-lang="es">De tu carpeta a tu sesión en 3 pasos</h2>
+    <h2 class="section-title" data-lang="en">From your folder to your session in 3 steps</h2>
 
     <!-- ES steps -->
     <div class="steps" data-lang="es">
       <div class="step">
         <div class="step-num">1</div>
         <h3>Importa tus tracks</h3>
-        <p>Arrastra carpetas o archivos (MP3, WAV, FLAC, M4A). Importa desde Rekordbox o Traktor con un click.</p>
+        <p>Arrastra carpetas o archivos (MP3, WAV, AIFF, FLAC, M4A…). Importa desde Rekordbox, Traktor o VirtualDJ con un clic.</p>
       </div>
       <div class="step">
         <div class="step-num">2</div>
@@ -590,7 +592,7 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem;text-align:center}
       <div class="step">
         <div class="step-num">1</div>
         <h3>Import your tracks</h3>
-        <p>Drag folders or files (MP3, WAV, FLAC, M4A). Import from Rekordbox or Traktor with one click.</p>
+        <p>Drag folders or files (MP3, WAV, AIFF, FLAC, M4A…). Import from Rekordbox, Traktor or VirtualDJ with one click.</p>
       </div>
       <div class="step">
         <div class="step-num">2</div>
@@ -613,8 +615,8 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem;text-align:center}
   <div class="container" style="text-align:center">
     <div class="section-label" data-lang="es">Precio</div>
     <div class="section-label" data-lang="en">Price</div>
-    <div class="section-title" data-lang="es">Gratis. Entera.</div>
-    <div class="section-title" data-lang="en">Free. All of it.</div>
+    <h2 class="section-title" data-lang="es">Gratis. Entera.</h2>
+    <h2 class="section-title" data-lang="en">Free. All of it.</h2>
     <p class="section-desc" style="margin:0 auto" data-lang="es">Hoy DJ Analyzer es gratis en todas sus plataformas y con todas sus funciones: analizar, la memoria colectiva, Escuchar, exportar a Rekordbox, Traktor y VirtualDJ y sincronizar entre tus aparatos.</p>
     <p class="section-desc" style="margin:0 auto" data-lang="en">Today DJ Analyzer is free on every platform and with every feature: analysis, the collective memory, Listen, export to Rekordbox, Traktor and VirtualDJ, and sync across your devices.</p>
   </div>
@@ -683,6 +685,9 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem;text-align:center}
 </section>
 
 <!-- FOOTER -->
+
+</main>
+
 <footer>
   <div class="footer-inner">
     <div class="footer-links">

@@ -14,7 +14,7 @@
 :root{
   --bg:#080808;--bg3:#0E0E0E;--bg4:#141414;
   --purple:#8B5CF6;--purple-light:#A78BFA;--cyan:#06B6D4;--green:#22C55E;
-  --text:#E8E8E8;--text2:#AAAAAA;--text3:#777777;--border:#1E1E1E;
+  --text:#E8E8E8;--text2:#AAAAAA;--text3:#8A8A8A;--border:#1E1E1E;
 }
 body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);
   min-height:100vh;display:flex;align-items:center;justify-content:center;padding:1.5rem;line-height:1.6}
@@ -33,7 +33,7 @@ h1{font-size:1.6rem;font-weight:800;margin-bottom:.6rem;
   font:inherit;font-size:.8rem;padding:.4rem .9rem;border-radius:100px;cursor:pointer}
 .copy:hover{border-color:var(--purple);color:var(--purple-light)}
 .btn{display:flex;align-items:center;justify-content:center;gap:.6rem;width:100%;
-  background:linear-gradient(135deg,var(--purple),var(--purple-light));color:#fff;
+  background:linear-gradient(135deg,#7C4DED,#6D45D0);color:#fff;
   font-weight:700;font-size:1rem;padding:.95rem 1rem;border-radius:12px;text-decoration:none;
   margin-bottom:.75rem}
 .btn.ghost{background:var(--bg4);border:1px solid var(--border);color:var(--text2);font-weight:600;font-size:.9rem}
@@ -46,7 +46,7 @@ h1{font-size:1.6rem;font-weight:800;margin-bottom:.6rem;
 </style>
 </head>
 <body>
-<div class="card">
+<main class="card">
 
   <h1 data-lang="es">Tu biblioteca, en el móvil</h1>
   <h1 data-lang="en">Your library, on your phone</h1>
@@ -109,7 +109,7 @@ h1{font-size:1.6rem;font-weight:800;margin-bottom:.6rem;
     <br><a href="../">djanalyzerpro.com</a>
   </p>
 
-</div>
+</main>
 
 <script>
 (function () {
